@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Kauã Muniz 👋
 
-<!--
-**kaua-muniz/kaua-muniz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na Anhanguera (formatura em dez/2028) e estagiário de dados na Aumovio, na área de Engenharia de Produção e Análise de Dados.
 
-Here are some ideas to get you started:
+No dia a dia, automatizo a coleta, a organização e o tratamento de dados de produção com **Python (Pandas e Selenium)**, **Excel** e **Power Automate**, acompanhando indicadores como **OEE** e paradas de linha. Antes, trabalhei com SQL e relatórios na AR Sistemas, com MySQL e Oracle.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+- **Linguagens e dados:** Python (Pandas, Selenium), SQL (MySQL, Oracle)
+- **BI e relatórios:** Power BI, DAX, Excel, ETL
+- **Automação:** Power Automate, SharePoint
+
+### Foco atual
+Análise de dados, BI e automação — buscando evoluir para uma posição Júnior de Dados/BI.
+
+🔗 LinkedIn: https://www.linkedin.com/in/kauarocha/
